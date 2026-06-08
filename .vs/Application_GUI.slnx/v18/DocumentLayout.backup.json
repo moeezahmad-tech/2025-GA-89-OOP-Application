@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|d:\\semester 2\\oop\\oop-labs\\application_gui\\form\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|solutionrelative:form\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|d:\\semester 2\\oop\\oop-labs\\application_gui\\form\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|solutionrelative:form\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|d:\\semester 2\\oop\\oop-labs\\application_gui\\database\\reportshandeling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|solutionrelative:database\\reportshandeling.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|d:\\semester 2\\oop\\oop-labs\\application_gui\\collections\\reportscollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|solutionrelative:collections\\reportscollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|d:\\semester 2\\oop\\oop-labs\\application_gui\\collections\\citizencollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F75764D-ABB3-469F-BF37-5806B1B2B080}|Application_GUI.csproj|solutionrelative:collections\\citizencollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportsForm.cs [Design]",
+              "DocumentMoniker": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Form\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "Form\\ReportsForm.cs",
+              "ToolTip": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Form\\ReportsForm.cs [Design]",
+              "RelativeToolTip": "Form\\ReportsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T05:55:49.934Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsHandeling.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Database\\ReportsHandeling.cs",
+              "RelativeDocumentMoniker": "Database\\ReportsHandeling.cs",
+              "ToolTip": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Database\\ReportsHandeling.cs",
+              "RelativeToolTip": "Database\\ReportsHandeling.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAiwGIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T05:48:08.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportsCollection.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Collections\\ReportsCollection.cs",
+              "RelativeDocumentMoniker": "Collections\\ReportsCollection.cs",
+              "ToolTip": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Collections\\ReportsCollection.cs",
+              "RelativeToolTip": "Collections\\ReportsCollection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T05:47:51.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDashboard.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Form\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "Form\\UserDashboard.cs",
+              "ToolTip": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Form\\UserDashboard.cs",
+              "RelativeToolTip": "Form\\UserDashboard.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T05:47:15.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CitizenCollection.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Collections\\CitizenCollection.cs",
+              "RelativeDocumentMoniker": "Collections\\CitizenCollection.cs",
+              "ToolTip": "D:\\semester 2\\OOP\\OOP-Labs\\Application_GUI\\Collections\\CitizenCollection.cs",
+              "RelativeToolTip": "Collections\\CitizenCollection.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAuwM4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T04:15:33.62Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
